@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working at Morgan Stanley<br>I am looking to collaborate from stakeholder and backend team<br>I am currently learning next.js and node.js
+I am currently working at Morgan Stanley<br>Senior Frontend Engineer with 10+ years of experience designing and delivering scalable, high-performance, enterprise web applications. Deep expertise in React,Next.js, Angular, TypeScript, Micro Frontends, and modern UI architecture. Strong background in performance optimization, accessibility, testing strategies, and CI/CD integration. Proven ability to lead frontend initiatives, mentor teams, and collaborate with cross-functional stakeholders.<br>I am currently learning next.js and node.js
 
 
 ## 🌐 Socials:
